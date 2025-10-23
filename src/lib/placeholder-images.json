@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-silhouette",
+      "description": "A silhouette of a person against a colorful background",
+      "imageUrl": "https://images.unsplash.com/photo-1674425587688-bbbeb6e0a7d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwcm9maWxlJTIwc2lsaG91ZXR0ZXxlbnwwfHx8fDE3NjExNjE4NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "profile silhouette"
+    },
+    {
+      "id": "agrisenseai",
+      "description": "Mockup of the AgriSenseAI web application on a laptop screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhZ3JpY3VsdHVyZSUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzYxMTIzNjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "agriculture technology"
+    },
+    {
+      "id": "nyaysarthi",
+      "description": "Mockup of the NyaySarthi web application on a laptop screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1682019652913-b61a48eeba4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsZWdhbCUyMGNoYXRib3R8ZW58MHx8fHwxNzYxMjA1MDkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "legal chatbot"
+    }
+  ]
+}

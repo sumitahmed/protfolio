@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 227 48% 10%;
+    --foreground: 0 0% 98%;
+    --card: 240 30% 14%;
+    --card-foreground: 0 0% 98%;
+    --popover: 227 48% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 190 95% 50%;           /* Changed from 51 100% 50% to cyan */
+    --primary-foreground: 0 0% 98%;   /* Changed to white text */
+    --secondary: 240 30% 20%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 30% 20%;
+    --muted-foreground: 240 9% 69%;
+    --accent: 190 95% 55%;             /* Changed from 51 100% 55% to cyan */
+    --accent-foreground: 0 0% 98%;     /* Changed to white text */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 30% 25%;
+    --input: 240 30% 25%;
+    --ring: 190 95% 50%;               /* Changed from 51 100% 50% to cyan */
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 227 48% 10%;
+    --foreground: 0 0% 98%;
+    --card: 240 30% 14%;
+    --card-foreground: 0 0% 98%;
+    --popover: 227 48% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 190 95% 50%;           /* Changed from 51 100% 50% to cyan */
+    --primary-foreground: 0 0% 98%;   /* Changed to white text */
+    --secondary: 240 30% 20%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 30% 20%;
+    --muted-foreground: 240 9% 69%;
+    --accent: 190 95% 55%;             /* Changed from 51 100% 55% to cyan */
+    --accent-foreground: 0 0% 98%;     /* Changed to white text */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 30% 25%;
+    --input: 240 30% 25%;
+    --ring: 190 95% 50%;               /* Changed from 51 100% 50% to cyan */
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-background text-foreground;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+  }
+  
+  body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(300deg, hsl(var(--background)), #06b6d4, #1a1a2e, #0891b2, #22d3ee);
+  background-size: 300% 300%;
+  animation: gradient-animation 25s ease infinite;
+  z-index: -2;
+  will-change: background-position;
+}
+
+  
+  body::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: hsl(var(--background));
+    opacity: 0.9;
+    z-index: -1;
+  }
+
+  @keyframes gradient-animation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  section {
+    @apply py-20 md:py-28;
+  }
+}
