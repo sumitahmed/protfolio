@@ -3,6 +3,7 @@ import { Download, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import Image from "next/image";
 
 
+
 const contactDetails = [
   {
     icon: Mail,
@@ -27,6 +28,7 @@ const contactDetails = [
 ];
 
 
+
 export function Hero() {
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative -mt-20 md:-mt-28">
@@ -47,6 +49,7 @@ export function Hero() {
           </p>
 
 
+
           <div className="space-y-3 pt-4">
             {contactDetails.map(({ icon: Icon, text, href }) => (
               <a
@@ -63,11 +66,13 @@ export function Hero() {
           </div>
 
 
-           <Button asChild size="lg" className="mt-8 group bg-primary hover:bg-accent hover:text-accent-foreground text-primary-foreground">
-            <a href="/resume.pdf" download>
-              Download CV <Download className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+
+          <Button asChild size="lg" className="mt-8 group bg-primary hover:bg-accent hover:text-accent-foreground text-primary-foreground">
+            <a href="/sumitAhmed.pdf" download="sumitAhmed.pdf">
+              Download Resume <Download className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
             </a>
           </Button>
+
 
 
         </div>
