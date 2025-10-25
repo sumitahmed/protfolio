@@ -1,38 +1,47 @@
-import type { LucideIcon } from "lucide-react";
-import { Code2, Code, Database, FileCode } from "lucide-react";
-import { GitIcon } from "@/components/icons/GitIcon";
-import { LinuxIcon } from "@/components/icons/LinuxIcon";
-import { MongodbIcon } from "@/components/icons/MongodbIcon";
-import { NodejsIcon } from "@/components/icons/NodejsIcon";
-import { PythonIcon } from "@/components/icons/PythonIcon";
-import { ReactIcon } from "@/components/icons/ReactIcon";
-import { VscodeIcon } from "@/components/icons/VscodeIcon";
-import { FastapiIcon } from "@/components/icons/FastapiIcon";
+import type { IconType } from "react-icons";
+import { 
+  SiReact, 
+  SiNodedotjs, 
+  SiMongodb, 
+  SiExpress, 
+  SiFastapi, 
+  SiFlask, 
+  SiGit, 
+  SiPycharm, 
+  SiNeovim,
+  SiJavascript,
+  SiTailwindcss,
+  SiC,
+  SiPython
+} from "react-icons/si";
 
+import { DiJava } from "react-icons/di";  // Java icon from DevIcons
+import { VscCode } from "react-icons/vsc";  // ✅ VS Code icon from VS Code Icons
 
-
-export const SKILLS_DATA: { name: string; icon: LucideIcon | React.FC<React.SVGProps<SVGSVGElement>> }[] = [
-  // Programming Languages
-  { name: "Python", icon: PythonIcon },
-  { name: "JavaScript", icon: Code2 },
-  { name: "Java", icon: Code },
-  { name: "C++", icon: FileCode },
-  { name: "C", icon: Code },
-  
-  // Frontend & Backend
-  { name: "React", icon: ReactIcon },
-  { name: "Node.js", icon: NodejsIcon },
-  { name: "FastAPI", icon: FastapiIcon },
-  { name: "MongoDB", icon: MongodbIcon },
-  
-  // Tools & Environment
-  { name: "VS Code", icon: VscodeIcon },
-  { name: "Git", icon: GitIcon },
-  { name: "Linux", icon: LinuxIcon },
+// Tech Stack
+export const TECH_STACK_DATA: { name: string; icon: IconType }[] = [
+  { name: "React", icon: SiReact },
+  { name: "Node.js", icon: SiNodedotjs },
+  { name: "MongoDB", icon: SiMongodb },
+  { name: "Express", icon: SiExpress },
+  { name: "FastAPI", icon: SiFastapi },
+  { name: "Flask", icon: SiFlask },
+  { name: "Git", icon: SiGit },
+  { name: "VS Code", icon: VscCode },  // ✅ Fixed - using VscCode from vsc library
+  { name: "PyCharm", icon: SiPycharm },
+  { name: "Neovim", icon: SiNeovim },
 ];
 
+// Skills/Languages
+export const SKILLS_LANG_DATA: { name: string; icon: IconType }[] = [
+  { name: "JavaScript", icon: SiJavascript },
+  { name: "Tailwind CSS", icon: SiTailwindcss },
+  { name: "Java", icon: DiJava },
+  { name: "C", icon: SiC },
+  { name: "Python", icon: SiPython },
+];
 
-
+// Projects
 export const PROJECTS_DATA = [
   {
     id: "agrisenseai",
@@ -58,9 +67,7 @@ export const PROJECTS_DATA = [
   },
 ];
 
-
-
-
+// Education
 export const EDUCATION_DATA = [
   {
     institution: "RCC Institute of Information Technology",
@@ -74,9 +81,7 @@ export const EDUCATION_DATA = [
   },
 ];
 
-
-
-
+// Navigation Links
 export const NAV_LINKS = [
   { href: "#home", label: "Home" },
   { href: "#about", label: "About" },

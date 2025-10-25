@@ -1,27 +1,51 @@
-import { SKILLS_DATA } from "@/app/data";
+import { TECH_STACK_DATA, SKILLS_LANG_DATA } from "@/app/data";
 import { GlassCard } from "@/components/ui/GlassCard";
 
 export function Skills() {
   return (
-    <section id="skills" className="py-20">
-      <h2 className="text-3xl font-bold font-headline tracking-tight text-center mb-12">
-        My Tech Stack & Skills
-      </h2>
-      
-      <GlassCard>
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
-          {SKILLS_DATA.map(({ name, icon: Icon }) => (
-            <div key={name} className="flex flex-col items-center gap-3 group cursor-pointer">
-              <div className="w-20 h-20 bg-background/50 rounded-2xl flex items-center justify-center border-2 border-border group-hover:border-primary transition-all duration-300 group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-primary/20">
-                <Icon className="w-10 h-10 text-muted-foreground group-hover:text-primary transition-colors" />
-              </div>
-              <p className="text-sm font-medium text-muted-foreground group-hover:text-foreground transition-colors text-center">
-                {name}
-              </p>
+    <section id="skills" className="py-20 px-4">
+      <div className="container mx-auto max-w-6xl">
+        {/* Two column grid layout */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          
+          {/* Tech Stack Section */}
+          <div>
+            <h2 className="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-blue-400 to-purple-600 bg-clip-text text-transparent">
+              My Tech Stack
+            </h2>
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+              {TECH_STACK_DATA.map(({ name, icon: Icon }) => (
+                <GlassCard
+                  key={name}
+                  className="flex flex-col items-center justify-center p-4 hover:scale-105 transition-transform duration-300"
+                >
+                  <Icon className="w-12 h-12 mb-3" />
+                  <span className="text-sm font-medium text-gray-200">{name}</span>
+                </GlassCard>
+              ))}
             </div>
-          ))}
+          </div>
+
+          {/* Skills/Languages Section */}
+          <div>
+            <h2 className="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-green-400 to-teal-600 bg-clip-text text-transparent">
+              Skills & Languages
+            </h2>
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+              {SKILLS_LANG_DATA.map(({ name, icon: Icon }) => (
+                <GlassCard
+                  key={name}
+                  className="flex flex-col items-center justify-center p-4 hover:scale-105 transition-transform duration-300"
+                >
+                  <Icon className="w-12 h-12 mb-3" />
+                  <span className="text-sm font-medium text-gray-200">{name}</span>
+                </GlassCard>
+              ))}
+            </div>
+          </div>
+
         </div>
-      </GlassCard>
+      </div>
     </section>
   );
 }

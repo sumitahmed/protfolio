@@ -2,17 +2,17 @@ import { Github, Linkedin, Twitter } from "lucide-react";
 
 const socialLinks = [
   {
-    href: "https://www.linkedin.com/in/sk-sumit-ahmed",
+    href: "https://www.linkedin.com/in/sk-sumit-ahmed-67a30227b/",
     icon: Linkedin,
     label: "LinkedIn",
   },
   {
-    href: "https://github.com/sksumitahmed",
+    href: "https://github.com/sumitahmed",
     icon: Github,
     label: "GitHub",
   },
   {
-    href: "https://twitter.com/sksumitahmed",
+    href: "https://x.com/sumitkun_",
     icon: Twitter,
     label: "Twitter",
   },
