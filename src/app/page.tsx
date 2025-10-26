@@ -1,19 +1,22 @@
+// app/page.tsx
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
 import { Skills } from "@/components/sections/Skills";
 import { Projects } from "@/components/sections/Projects";
+import { Certifications } from "@/components/sections/Certifications";
 
 export default function Home() {
   return (
     <>
       <Header />
-      <main className="container mx-auto px-4 py-8">
+      <main>
         <Hero />
+        <About />
         <Skills />
         <Projects />
-        <About />
+        <Certifications />
       </main>
       <Footer />
     </>
